@@ -1,0 +1,14 @@
+C:\CSharp\Collection\bin\Debug\net10.0\Collection.exe
+C:\CSharp\Collection\bin\Debug\net10.0\Collection.deps.json
+C:\CSharp\Collection\bin\Debug\net10.0\Collection.runtimeconfig.json
+C:\CSharp\Collection\bin\Debug\net10.0\Collection.dll
+C:\CSharp\Collection\bin\Debug\net10.0\Collection.pdb
+C:\CSharp\Collection\obj\Debug\net10.0\Collection.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\Collection\obj\Debug\net10.0\Collection.AssemblyInfoInputs.cache
+C:\CSharp\Collection\obj\Debug\net10.0\Collection.AssemblyInfo.cs
+C:\CSharp\Collection\obj\Debug\net10.0\Collection.csproj.CoreCompileInputs.cache
+C:\CSharp\Collection\obj\Debug\net10.0\Collection.dll
+C:\CSharp\Collection\obj\Debug\net10.0\refint\Collection.dll
+C:\CSharp\Collection\obj\Debug\net10.0\Collection.pdb
+C:\CSharp\Collection\obj\Debug\net10.0\Collection.genruntimeconfig.cache
+C:\CSharp\Collection\obj\Debug\net10.0\ref\Collection.dll

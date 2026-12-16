@@ -1,0 +1,14 @@
+C:\CSharp\STRING\bin\Debug\net10.0\STRING.exe
+C:\CSharp\STRING\bin\Debug\net10.0\STRING.deps.json
+C:\CSharp\STRING\bin\Debug\net10.0\STRING.runtimeconfig.json
+C:\CSharp\STRING\bin\Debug\net10.0\STRING.dll
+C:\CSharp\STRING\bin\Debug\net10.0\STRING.pdb
+C:\CSharp\STRING\obj\Debug\net10.0\STRING.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\STRING\obj\Debug\net10.0\STRING.AssemblyInfoInputs.cache
+C:\CSharp\STRING\obj\Debug\net10.0\STRING.AssemblyInfo.cs
+C:\CSharp\STRING\obj\Debug\net10.0\STRING.csproj.CoreCompileInputs.cache
+C:\CSharp\STRING\obj\Debug\net10.0\STRING.dll
+C:\CSharp\STRING\obj\Debug\net10.0\refint\STRING.dll
+C:\CSharp\STRING\obj\Debug\net10.0\STRING.pdb
+C:\CSharp\STRING\obj\Debug\net10.0\STRING.genruntimeconfig.cache
+C:\CSharp\STRING\obj\Debug\net10.0\ref\STRING.dll

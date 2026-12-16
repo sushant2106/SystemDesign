@@ -1,0 +1,14 @@
+C:\CSharp\Methods\bin\Debug\net10.0\Methods.exe
+C:\CSharp\Methods\bin\Debug\net10.0\Methods.deps.json
+C:\CSharp\Methods\bin\Debug\net10.0\Methods.runtimeconfig.json
+C:\CSharp\Methods\bin\Debug\net10.0\Methods.dll
+C:\CSharp\Methods\bin\Debug\net10.0\Methods.pdb
+C:\CSharp\Methods\obj\Debug\net10.0\Methods.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\Methods\obj\Debug\net10.0\Methods.AssemblyInfoInputs.cache
+C:\CSharp\Methods\obj\Debug\net10.0\Methods.AssemblyInfo.cs
+C:\CSharp\Methods\obj\Debug\net10.0\Methods.csproj.CoreCompileInputs.cache
+C:\CSharp\Methods\obj\Debug\net10.0\Methods.dll
+C:\CSharp\Methods\obj\Debug\net10.0\refint\Methods.dll
+C:\CSharp\Methods\obj\Debug\net10.0\Methods.pdb
+C:\CSharp\Methods\obj\Debug\net10.0\Methods.genruntimeconfig.cache
+C:\CSharp\Methods\obj\Debug\net10.0\ref\Methods.dll

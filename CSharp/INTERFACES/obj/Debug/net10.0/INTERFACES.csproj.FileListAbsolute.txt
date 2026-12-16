@@ -1,0 +1,14 @@
+C:\CSharp\INTERFACES\bin\Debug\net10.0\INTERFACES.exe
+C:\CSharp\INTERFACES\bin\Debug\net10.0\INTERFACES.deps.json
+C:\CSharp\INTERFACES\bin\Debug\net10.0\INTERFACES.runtimeconfig.json
+C:\CSharp\INTERFACES\bin\Debug\net10.0\INTERFACES.dll
+C:\CSharp\INTERFACES\bin\Debug\net10.0\INTERFACES.pdb
+C:\CSharp\INTERFACES\obj\Debug\net10.0\INTERFACES.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\INTERFACES\obj\Debug\net10.0\INTERFACES.AssemblyInfoInputs.cache
+C:\CSharp\INTERFACES\obj\Debug\net10.0\INTERFACES.AssemblyInfo.cs
+C:\CSharp\INTERFACES\obj\Debug\net10.0\INTERFACES.csproj.CoreCompileInputs.cache
+C:\CSharp\INTERFACES\obj\Debug\net10.0\INTERFACES.dll
+C:\CSharp\INTERFACES\obj\Debug\net10.0\refint\INTERFACES.dll
+C:\CSharp\INTERFACES\obj\Debug\net10.0\INTERFACES.pdb
+C:\CSharp\INTERFACES\obj\Debug\net10.0\INTERFACES.genruntimeconfig.cache
+C:\CSharp\INTERFACES\obj\Debug\net10.0\ref\INTERFACES.dll

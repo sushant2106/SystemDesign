@@ -1,0 +1,14 @@
+C:\CSharp\INHERITANCE\bin\Debug\net10.0\INHERITANCE.exe
+C:\CSharp\INHERITANCE\bin\Debug\net10.0\INHERITANCE.deps.json
+C:\CSharp\INHERITANCE\bin\Debug\net10.0\INHERITANCE.runtimeconfig.json
+C:\CSharp\INHERITANCE\bin\Debug\net10.0\INHERITANCE.dll
+C:\CSharp\INHERITANCE\bin\Debug\net10.0\INHERITANCE.pdb
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\INHERITANCE.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\INHERITANCE.AssemblyInfoInputs.cache
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\INHERITANCE.AssemblyInfo.cs
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\INHERITANCE.csproj.CoreCompileInputs.cache
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\INHERITANCE.dll
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\refint\INHERITANCE.dll
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\INHERITANCE.pdb
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\INHERITANCE.genruntimeconfig.cache
+C:\CSharp\INHERITANCE\obj\Debug\net10.0\ref\INHERITANCE.dll

@@ -1,0 +1,15 @@
+C:\CSharp\hello-cart\bin\Debug\net10.0\hello-cart.exe
+C:\CSharp\hello-cart\bin\Debug\net10.0\hello-cart.deps.json
+C:\CSharp\hello-cart\bin\Debug\net10.0\hello-cart.runtimeconfig.json
+C:\CSharp\hello-cart\bin\Debug\net10.0\hello-cart.dll
+C:\CSharp\hello-cart\bin\Debug\net10.0\hello-cart.pdb
+C:\CSharp\hello-cart\obj\Debug\net10.0\hello-cart.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\hello-cart\obj\Debug\net10.0\hello-cart.AssemblyInfoInputs.cache
+C:\CSharp\hello-cart\obj\Debug\net10.0\hello-cart.AssemblyInfo.cs
+C:\CSharp\hello-cart\obj\Debug\net10.0\hello-cart.csproj.CoreCompileInputs.cache
+C:\CSharp\hello-cart\obj\Debug\net10.0\hello-cart.dll
+C:\CSharp\hello-cart\obj\Debug\net10.0\refint\hello-cart.dll
+C:\CSharp\hello-cart\obj\Debug\net10.0\hello-cart.pdb
+C:\CSharp\hello-cart\obj\Debug\net10.0\hello-cart.genruntimeconfig.cache
+C:\CSharp\hello-cart\obj\Debug\net10.0\ref\hello-cart.dll
+C:\CSharp\hello-cart\obj\Debug\net10.0\hello-cart.csproj.Up2Date

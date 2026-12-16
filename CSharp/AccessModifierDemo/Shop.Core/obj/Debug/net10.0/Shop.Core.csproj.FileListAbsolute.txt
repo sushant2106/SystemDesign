@@ -1,0 +1,11 @@
+C:\CSharp\AccessModifierDemo\Shop.Core\bin\Debug\net10.0\Shop.Core.deps.json
+C:\CSharp\AccessModifierDemo\Shop.Core\bin\Debug\net10.0\Shop.Core.dll
+C:\CSharp\AccessModifierDemo\Shop.Core\bin\Debug\net10.0\Shop.Core.pdb
+C:\CSharp\AccessModifierDemo\Shop.Core\obj\Debug\net10.0\Shop.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\AccessModifierDemo\Shop.Core\obj\Debug\net10.0\Shop.Core.AssemblyInfoInputs.cache
+C:\CSharp\AccessModifierDemo\Shop.Core\obj\Debug\net10.0\Shop.Core.AssemblyInfo.cs
+C:\CSharp\AccessModifierDemo\Shop.Core\obj\Debug\net10.0\Shop.Core.csproj.CoreCompileInputs.cache
+C:\CSharp\AccessModifierDemo\Shop.Core\obj\Debug\net10.0\Shop.Core.dll
+C:\CSharp\AccessModifierDemo\Shop.Core\obj\Debug\net10.0\refint\Shop.Core.dll
+C:\CSharp\AccessModifierDemo\Shop.Core\obj\Debug\net10.0\Shop.Core.pdb
+C:\CSharp\AccessModifierDemo\Shop.Core\obj\Debug\net10.0\ref\Shop.Core.dll

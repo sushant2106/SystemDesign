@@ -1,0 +1,14 @@
+C:\CSharp\DelegateEvent\bin\Debug\net10.0\DelegateEvent.exe
+C:\CSharp\DelegateEvent\bin\Debug\net10.0\DelegateEvent.deps.json
+C:\CSharp\DelegateEvent\bin\Debug\net10.0\DelegateEvent.runtimeconfig.json
+C:\CSharp\DelegateEvent\bin\Debug\net10.0\DelegateEvent.dll
+C:\CSharp\DelegateEvent\bin\Debug\net10.0\DelegateEvent.pdb
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\DelegateEvent.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\DelegateEvent.AssemblyInfoInputs.cache
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\DelegateEvent.AssemblyInfo.cs
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\DelegateEvent.csproj.CoreCompileInputs.cache
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\DelegateEvent.dll
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\refint\DelegateEvent.dll
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\DelegateEvent.pdb
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\DelegateEvent.genruntimeconfig.cache
+C:\CSharp\DelegateEvent\obj\Debug\net10.0\ref\DelegateEvent.dll

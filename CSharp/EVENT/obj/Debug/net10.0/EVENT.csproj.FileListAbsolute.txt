@@ -1,0 +1,14 @@
+C:\CSharp\EVENT\bin\Debug\net10.0\EVENT.exe
+C:\CSharp\EVENT\bin\Debug\net10.0\EVENT.deps.json
+C:\CSharp\EVENT\bin\Debug\net10.0\EVENT.runtimeconfig.json
+C:\CSharp\EVENT\bin\Debug\net10.0\EVENT.dll
+C:\CSharp\EVENT\bin\Debug\net10.0\EVENT.pdb
+C:\CSharp\EVENT\obj\Debug\net10.0\EVENT.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\EVENT\obj\Debug\net10.0\EVENT.AssemblyInfoInputs.cache
+C:\CSharp\EVENT\obj\Debug\net10.0\EVENT.AssemblyInfo.cs
+C:\CSharp\EVENT\obj\Debug\net10.0\EVENT.csproj.CoreCompileInputs.cache
+C:\CSharp\EVENT\obj\Debug\net10.0\EVENT.dll
+C:\CSharp\EVENT\obj\Debug\net10.0\refint\EVENT.dll
+C:\CSharp\EVENT\obj\Debug\net10.0\EVENT.pdb
+C:\CSharp\EVENT\obj\Debug\net10.0\EVENT.genruntimeconfig.cache
+C:\CSharp\EVENT\obj\Debug\net10.0\ref\EVENT.dll

@@ -1,0 +1,14 @@
+C:\CSharp\Polymorphism\bin\Debug\net10.0\Polymorphism.exe
+C:\CSharp\Polymorphism\bin\Debug\net10.0\Polymorphism.deps.json
+C:\CSharp\Polymorphism\bin\Debug\net10.0\Polymorphism.runtimeconfig.json
+C:\CSharp\Polymorphism\bin\Debug\net10.0\Polymorphism.dll
+C:\CSharp\Polymorphism\bin\Debug\net10.0\Polymorphism.pdb
+C:\CSharp\Polymorphism\obj\Debug\net10.0\Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\Polymorphism\obj\Debug\net10.0\Polymorphism.AssemblyInfoInputs.cache
+C:\CSharp\Polymorphism\obj\Debug\net10.0\Polymorphism.AssemblyInfo.cs
+C:\CSharp\Polymorphism\obj\Debug\net10.0\Polymorphism.csproj.CoreCompileInputs.cache
+C:\CSharp\Polymorphism\obj\Debug\net10.0\Polymorphism.dll
+C:\CSharp\Polymorphism\obj\Debug\net10.0\refint\Polymorphism.dll
+C:\CSharp\Polymorphism\obj\Debug\net10.0\Polymorphism.pdb
+C:\CSharp\Polymorphism\obj\Debug\net10.0\Polymorphism.genruntimeconfig.cache
+C:\CSharp\Polymorphism\obj\Debug\net10.0\ref\Polymorphism.dll
