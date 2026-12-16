@@ -1,0 +1,8 @@
+C:\ASP\ConfigurationHttpClient\StockApp\StockAppExample\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\ASP\ConfigurationHttpClient\StockApp\StockAppExample\obj\Debug\net10.0\StockAppExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\ASP\ConfigurationHttpClient\StockApp\StockAppExample\obj\Debug\net10.0\StockAppExample.AssemblyInfoInputs.cache
+C:\ASP\ConfigurationHttpClient\StockApp\StockAppExample\obj\Debug\net10.0\StockAppExample.AssemblyInfo.cs
+C:\ASP\ConfigurationHttpClient\StockApp\StockAppExample\obj\Debug\net10.0\StockAppExample.csproj.CoreCompileInputs.cache
+C:\ASP\ConfigurationHttpClient\StockApp\StockAppExample\obj\Debug\net10.0\StockAppExample.MvcApplicationPartsAssemblyInfo.cache
+C:\ASP\ConfigurationHttpClient\StockApp\StockAppExample\obj\Debug\net10.0\StockAppExample.RazorAssemblyInfo.cache
+C:\ASP\ConfigurationHttpClient\StockApp\StockAppExample\obj\Debug\net10.0\StockAppExample.RazorAssemblyInfo.cs

@@ -1,0 +1,5 @@
+C:\ASP\CleanArchitecture\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net10.0\ContactsManager.Core.csproj.AssemblyReference.cache
+C:\ASP\CleanArchitecture\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net10.0\ContactsManager.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\ASP\CleanArchitecture\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net10.0\ContactsManager.Core.AssemblyInfoInputs.cache
+C:\ASP\CleanArchitecture\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net10.0\ContactsManager.Core.AssemblyInfo.cs
+C:\ASP\CleanArchitecture\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net10.0\ContactsManager.Core.csproj.CoreCompileInputs.cache

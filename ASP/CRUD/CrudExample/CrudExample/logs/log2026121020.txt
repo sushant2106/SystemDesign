@@ -1,0 +1,12 @@
+2026-12-10 20:00:50.947 +05:30 [INF] User profile is available. Using 'C:\Users\Sushant Gupta\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-10 20:00:51.438 +05:30 [INF] Now listening on: http://localhost:5218
+2026-12-10 20:00:51.451 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 20:00:51.457 +05:30 [INF] Hosting environment: Development
+2026-12-10 20:00:51.478 +05:30 [INF] Content root path: C:\ASP\Testing\CrudExample\CrudExample
+2026-12-10 20:01:19.913 +05:30 [INF] Application is shutting down...
+2026-12-10 20:18:36.286 +05:30 [INF] User profile is available. Using 'C:\Users\Sushant Gupta\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-10 20:18:36.769 +05:30 [INF] Now listening on: http://localhost:5218
+2026-12-10 20:18:36.786 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 20:18:36.798 +05:30 [INF] Hosting environment: Development
+2026-12-10 20:18:36.801 +05:30 [INF] Content root path: C:\ASP\Testing\CrudExample\CrudExample
+2026-12-10 20:19:05.365 +05:30 [INF] Application is shutting down...

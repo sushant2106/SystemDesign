@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF3BCD-6C0D-80F8-C471-229162268538}|JWTWEBAPI\\JWTWEBAPI.csproj|c:\\asp\\jwtapi\\jwtwebapi\\jwtwebapi\\services\\itokengeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAEF3BCD-6C0D-80F8-C471-229162268538}|JWTWEBAPI\\JWTWEBAPI.csproj|solutionrelative:jwtwebapi\\services\\itokengeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF3BCD-6C0D-80F8-C471-229162268538}|JWTWEBAPI\\JWTWEBAPI.csproj|c:\\asp\\jwtapi\\jwtwebapi\\jwtwebapi\\services\\tokengeneratorservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAEF3BCD-6C0D-80F8-C471-229162268538}|JWTWEBAPI\\JWTWEBAPI.csproj|solutionrelative:jwtwebapi\\services\\tokengeneratorservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF3BCD-6C0D-80F8-C471-229162268538}|JWTWEBAPI\\JWTWEBAPI.csproj|c:\\asp\\jwtapi\\jwtwebapi\\jwtwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAEF3BCD-6C0D-80F8-C471-229162268538}|JWTWEBAPI\\JWTWEBAPI.csproj|solutionrelative:jwtwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokenGeneratorService .cs",
+              "DocumentMoniker": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\Services\\TokenGeneratorService .cs",
+              "RelativeDocumentMoniker": "JWTWEBAPI\\Services\\TokenGeneratorService .cs",
+              "ToolTip": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\Services\\TokenGeneratorService .cs",
+              "RelativeToolTip": "JWTWEBAPI\\Services\\TokenGeneratorService .cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T14:55:11.764Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ITokenGeneratorService.cs",
+              "DocumentMoniker": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\Services\\ITokenGeneratorService.cs",
+              "RelativeDocumentMoniker": "JWTWEBAPI\\Services\\ITokenGeneratorService.cs",
+              "ToolTip": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\Services\\ITokenGeneratorService.cs",
+              "RelativeToolTip": "JWTWEBAPI\\Services\\ITokenGeneratorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T14:55:08.726Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\Program.cs",
+              "RelativeDocumentMoniker": "JWTWEBAPI\\Program.cs",
+              "ToolTip": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\Program.cs",
+              "RelativeToolTip": "JWTWEBAPI\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T06:41:22.462Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "dgSpecHash": "0TtlWFut+SI=",
+  "success": true,
+  "projectFilePath": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\JWTWEBAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.0\\microsoft.aspnetcore.authentication.jwtbearer.10.0.0.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.25.0\\microsoft.identitymodel.abstractions.8.25.0.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.25.0\\microsoft.identitymodel.jsonwebtokens.8.25.0.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.identitymodel.logging\\8.25.0\\microsoft.identitymodel.logging.8.25.0.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.0.1\\microsoft.identitymodel.protocols.8.0.1.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.0.1\\microsoft.identitymodel.protocols.openidconnect.8.0.1.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.25.0\\microsoft.identitymodel.tokens.8.25.0.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.25.0\\system.identitymodel.tokens.jwt.8.25.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "projectPath": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\JWTWEBAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\ASP\\JWTAPI\\JWTWEBAPI\\JWTWEBAPI\\JWTWEBAPI.csproj",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

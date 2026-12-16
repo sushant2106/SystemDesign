@@ -1,0 +1,15 @@
+C:\ASP\Dependency Injection\01. DE\Services\bin\Debug\net10.0\Services.deps.json
+C:\ASP\Dependency Injection\01. DE\Services\bin\Debug\net10.0\Services.dll
+C:\ASP\Dependency Injection\01. DE\Services\bin\Debug\net10.0\Services.pdb
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\Services.AssemblyInfoInputs.cache
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\Services.AssemblyInfo.cs
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\Services.csproj.CoreCompileInputs.cache
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\Services.dll
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\refint\Services.dll
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\Services.pdb
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\ref\Services.dll
+C:\ASP\Dependency Injection\01. DE\Services\bin\Debug\net10.0\ServiceContracts.dll
+C:\ASP\Dependency Injection\01. DE\Services\bin\Debug\net10.0\ServiceContracts.pdb
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\Services.csproj.AssemblyReference.cache
+C:\ASP\Dependency Injection\01. DE\Services\obj\Debug\net10.0\Services.csproj.Up2Date

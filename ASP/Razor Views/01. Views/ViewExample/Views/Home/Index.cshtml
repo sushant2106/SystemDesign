@@ -1,0 +1,150 @@
+@using System.Diagnostics.Eventing.Reader
+@using System.Security.Cryptography
+@using ViewExample.Models
+@{
+    @* string appTitle="App.NEt Core Demo App";    *@
+    Person person=new Person()
+    {
+        Name="Sachin",
+        DateOfBirth=Convert.ToDateTime("2000-07-11"),
+        PersonGender=Gender.Male
+    } ;
+
+    List<Person>people=new List<Person>()
+    {
+        new Person() {
+        Name = "Sachin",
+        DateOfBirth = new DateTime(2000, 7, 11),
+        PersonGender = Gender.Male
+         },
+
+        new Person(){
+        Name = "Priya",
+        DateOfBirth = new DateTime(1998, 3, 15),
+        PersonGender = Gender.Female
+        },
+
+        new()
+       {
+        Name = "Rahul",
+        DateOfBirth = new DateTime(2002, 12, 25),
+        PersonGender = Gender.Male
+        }
+
+    };
+
+
+}
+
+@functions{
+    //local fucntion --after adding fucntion is become method
+    //after adding function it become method 
+
+    double? GetAge(DateTime? DateOfBirth)
+    {
+        if(DateOfBirth is not null)
+        {
+            return Math.Round((DateTime.Now -DateOfBirth.Value).TotalDays/365.25);
+        }
+
+        else
+        {
+            return null;
+        }
+    }
+
+    int x=10;
+
+    string Name {get;set;}="Hello Name";
+
+   // string alertMessage=$"<script>alert('{person.Count} people found')</script>";
+
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["appTitle"]</title>
+</head>
+<body>
+@* 
+   @Html.Raw(alertMessage) *@
+   <h1>Welcome</h1>
+   <h2>Hello @person.Name</h2>
+    
+    @if(person.DateOfBirth.HasValue)
+        {
+            double age = Math.Round(
+         (DateTime.Now - person.DateOfBirth.Value).TotalDays / 365.25);
+           <h3>@age years old</h3>
+        }
+        else
+        {
+            <h3>Date of Borth is Unknown</h3>
+        }
+
+        @switch (person.PersonGender)
+        {
+            case Gender.Male: 
+            <p>Nov 19th,is international Ments day</p>
+            break;
+
+            case Gender.Female:
+            <p>March 8th international Womens day</p>
+            break;
+
+            case Gender.Other:
+            <p>31st March is Transgender international day</p>
+            break;
+
+        }
+
+        @foreach(Person person in people)
+        {  
+            @* <text>Hello to</text>
+             <span>Hello in different way</span> *@
+
+            @: this is literal - static text
+            
+            <div>@person.Name
+            <span>,</span>
+            <span>@person.PersonGender</span>
+
+            @if(person.DateOfBirth != null)
+            {
+                <span>@person.DateOfBirth.Value.ToString("MM/dd/yyyy")</span>
+
+                <span>@GetAge(person.DateOfBirth) years old</span>
+            }
+            </div>
+        }
+       
+       @{
+         List<Person>? people=(List<Person>?)ViewData["house"];
+       }
+
+
+        @for(int i = 0; i < 3; i++)
+        {   
+           
+
+            Person? person=people[i];
+        }
+
+        @for(int i = 0; i < 3; i++)
+        {
+            <span>I am Checking..</span>
+        }
+
+
+    
+
+
+    
+
+
+
+</body>
+</html>

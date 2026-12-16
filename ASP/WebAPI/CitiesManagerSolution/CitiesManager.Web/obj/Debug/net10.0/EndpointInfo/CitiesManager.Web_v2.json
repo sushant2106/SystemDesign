@@ -1,0 +1,42 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Cities Manager API",
+    "description": "This is a sample Cities Manager API",
+    "contact": {
+      "name": "Sushant",
+      "email": "sushant@example.com"
+    },
+    "version": "v2"
+  },
+  "paths": {
+    "/api/v2/Cities": {
+      "get": {
+        "tags": [
+          "Cities"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": { },
+  "tags": [
+    {
+      "name": "Cities"
+    }
+  ]
+}

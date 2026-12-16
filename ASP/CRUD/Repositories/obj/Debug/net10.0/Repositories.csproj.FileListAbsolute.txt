@@ -1,0 +1,17 @@
+C:\ASP\Testing\Repositories\bin\Debug\net10.0\Repositories.deps.json
+C:\ASP\Testing\Repositories\bin\Debug\net10.0\Repositories.dll
+C:\ASP\Testing\Repositories\bin\Debug\net10.0\Repositories.pdb
+C:\ASP\Testing\Repositories\bin\Debug\net10.0\Entities.dll
+C:\ASP\Testing\Repositories\bin\Debug\net10.0\RepositoryContracts.dll
+C:\ASP\Testing\Repositories\bin\Debug\net10.0\RepositoryContracts.pdb
+C:\ASP\Testing\Repositories\bin\Debug\net10.0\Entities.pdb
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\Repositories.csproj.AssemblyReference.cache
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\Repositories.AssemblyInfoInputs.cache
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\Repositories.AssemblyInfo.cs
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\Repositories.csproj.CoreCompileInputs.cache
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\Reposito.787EC4B2.Up2Date
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\Repositories.dll
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\refint\Repositories.dll
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\Repositories.pdb
+C:\ASP\Testing\Repositories\obj\Debug\net10.0\ref\Repositories.dll

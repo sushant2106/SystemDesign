@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ASP\\EFNavigation\\eforeNavigation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|c:\\asp\\efnavigation\\eforenavigation\\eforenavigation\\makefile||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|solutionrelative:eforenavigation\\makefile||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|c:\\asp\\efnavigation\\eforenavigation\\eforenavigation\\eforenavigation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|solutionrelative:eforenavigation\\eforenavigation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|c:\\asp\\efnavigation\\eforenavigation\\eforenavigation\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|solutionrelative:eforenavigation\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|c:\\asp\\efnavigation\\eforenavigation\\eforenavigation\\configuration\\departmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|solutionrelative:eforenavigation\\configuration\\departmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|c:\\asp\\efnavigation\\eforenavigation\\eforenavigation\\data\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|solutionrelative:eforenavigation\\data\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|c:\\asp\\efnavigation\\eforenavigation\\eforenavigation\\configuration\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|solutionrelative:eforenavigation\\configuration\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|c:\\asp\\efnavigation\\eforenavigation\\eforenavigation\\data\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB867527-08D9-4324-8AB9-091BEF4B939A}|eforeNavigation\\eforeNavigation.csproj|solutionrelative:eforenavigation\\data\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Makefile",
+              "DocumentMoniker": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Makefile",
+              "RelativeDocumentMoniker": "eforeNavigation\\Makefile",
+              "ToolTip": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Makefile",
+              "RelativeToolTip": "eforeNavigation\\Makefile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-08T11:06:58.504Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "eforeNavigation",
+              "DocumentMoniker": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\eforeNavigation.csproj",
+              "RelativeDocumentMoniker": "eforeNavigation\\eforeNavigation.csproj",
+              "ToolTip": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\eforeNavigation.csproj",
+              "RelativeToolTip": "eforeNavigation\\eforeNavigation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T11:05:43.165Z",
+              "EditorCaption": "",
+              "OwnerCaption": "eforeNavigation"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentConfiguration.cs",
+              "DocumentMoniker": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Configuration\\DepartmentConfiguration.cs",
+              "RelativeDocumentMoniker": "eforeNavigation\\Configuration\\DepartmentConfiguration.cs",
+              "ToolTip": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Configuration\\DepartmentConfiguration.cs",
+              "RelativeToolTip": "eforeNavigation\\Configuration\\DepartmentConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:49:02.658Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Data\\Department.cs",
+              "RelativeDocumentMoniker": "eforeNavigation\\Data\\Department.cs",
+              "ToolTip": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Data\\Department.cs",
+              "RelativeToolTip": "eforeNavigation\\Data\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:46:44.975Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Data\\UserProfile.cs",
+              "RelativeDocumentMoniker": "eforeNavigation\\Data\\UserProfile.cs",
+              "ToolTip": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Data\\UserProfile.cs",
+              "RelativeToolTip": "eforeNavigation\\Data\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:33:09.748Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Data\\User.cs",
+              "RelativeDocumentMoniker": "eforeNavigation\\Data\\User.cs",
+              "ToolTip": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Data\\User.cs",
+              "RelativeToolTip": "eforeNavigation\\Data\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:33:06.88Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Configuration\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "eforeNavigation\\Configuration\\UserConfiguration.cs",
+              "ToolTip": "C:\\ASP\\EFNavigation\\eforeNavigation\\eforeNavigation\\Configuration\\UserConfiguration.cs",
+              "RelativeToolTip": "eforeNavigation\\Configuration\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:28:50.159Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

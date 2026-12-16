@@ -1,0 +1,63 @@
+[
+  {
+    "ContainingType": "JWTWEBAPI.Controllers.EmployeController",
+    "Method": "Get",
+    "RelativePath": "api/Employe",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JWTWEBAPI.Controllers.EmployeController",
+    "Method": "Post",
+    "RelativePath": "api/Employe",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JWTWEBAPI.Controllers.EmployeController",
+    "Method": "Put",
+    "RelativePath": "api/Employe",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JWTWEBAPI.Controllers.EmployeController",
+    "Method": "Delete",
+    "RelativePath": "api/Employe",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JWTWEBAPI.Controllers.TokenController",
+    "Method": "Get",
+    "RelativePath": "api/Token/genrate/{username}/{password}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "username",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "password",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

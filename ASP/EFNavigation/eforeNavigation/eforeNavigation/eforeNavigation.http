@@ -1,0 +1,6 @@
+@eforeNavigation_HostAddress = http://localhost:5067
+
+GET {{eforeNavigation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

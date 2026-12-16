@@ -1,0 +1,19 @@
+﻿@{
+    ViewBag.Title = "Home";
+}
+
+<h1>Home</h1>
+
+<div class="box">
+    Enviornment: @ViewBag.CurrentEnvironment
+</div>
+
+<environment include="Devlopment">
+    <button class="button button-blue-back">Button for Devlopemt Enviornment</button>
+</environment>
+
+
+<environment exclude="Beta">
+    <button class="button button-blue-back">Exclude for Beta Enviornment</button>
+</environment>
+

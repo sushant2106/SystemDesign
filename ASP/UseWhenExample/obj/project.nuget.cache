@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "3CpiCKc2j4c=",
+  "success": true,
+  "projectFilePath": "C:\\ASP\\UseWhenExample\\UseWhenExample.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\Sushant Gupta\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
